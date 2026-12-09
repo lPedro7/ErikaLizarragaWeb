@@ -1,3 +1,19 @@
+/* ===== Fuentes (alojadas en la web, subconjunto latino) ===== */
+@font-face {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("fonts/fraunces-latin.woff2") format("woff2");
+}
+@font-face {
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("fonts/dmsans-latin.woff2") format("woff2");
+}
+
 /* ===== Variables ===== */
 :root {
   --lilac-50: #f8f5fc;
@@ -47,6 +63,7 @@ p { margin: 0 0 1em; }
   font-size: .8rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
   color: var(--lilac-500); margin-bottom: .8rem;
 }
+h1 .eyebrow { display: block; font-family: var(--sans); line-height: 1.5; }
 
 /* ===== Botones ===== */
 .btn {
